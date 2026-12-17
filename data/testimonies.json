@@ -1,0 +1,146 @@
+[
+  {
+    "code": "V01",
+    "name": "Arsène Lupin",
+    "innocent": [
+      "I gave a guided tour until 10:30 p.m., then I stayed in the cafeteria with the staff. I didn't see anything unusual.",
+      "I know every corner of this museum, it's my pride. And yet last night, nothing caught my attention."
+    ],
+    "guilty": [
+      "A guided tour, yes... well, I did manage to slip away for a moment. Groups mix so quickly at that time of night.",
+      "The alarms? I was... in the service corridors. Alone. I don't remember every single minute very precisely."
+    ]
+  },
+  {
+    "code": "V02",
+    "name": "Fantômas",
+    "innocent": [
+      "I was in a meeting with the patronage department until midnight. Everyone can confirm it.",
+      "I didn't come for the display cases but to negotiate a loan. I can provide the paperwork."
+    ],
+    "guilty": [
+      "Me, in the gallery? Ridiculous... Well, I came in through a side door to avoid the paparazzi, that's all.",
+      "I'd rather not answer questions about my movements. My schedule is nobody's business but mine."
+    ]
+  },
+  {
+    "code": "V03",
+    "name": "Carmen Sandiego",
+    "innocent": [
+      "I've been noting inventory numbers for years; I remember every display case, and they were intact at 10:45 p.m.",
+      "I was helping with the reception of artworks. Ask the gallery manager, he can confirm I was there."
+    ],
+    "guilty": [
+      "The display cases? I didn't open them... I mean, I did handle a lock, yes, for a check, but I left right away.",
+      "An alibi? I was in the study room, alone. The study room leads to nobody. Convenient, isn't it?"
+    ]
+  },
+  {
+    "code": "V04",
+    "name": "Catwoman",
+    "innocent": [
+      "I went up the service staircase and stayed near the cloakroom, waiting for a friend who never showed up.",
+      "The museum's technology impressed me: I didn't touch anything, I promise. I was just looking at the cables."
+    ],
+    "guilty": [
+      "I climbed... no, I walked along the scaffolding. The rooftops were dark last night, nobody saw me there.",
+      "My catsuit? It's sportswear, come on. Go and check the dust on the cornices if you like."
+    ]
+  },
+  {
+    "code": "V05",
+    "name": "Rocambole",
+    "innocent": [
+      "I was covering the retrospective; my notebook is time-stamped until 11:50 p.m., in the portrait room.",
+      "A journalist sees everything, believe me. I didn't see any shadow prowling around the Apollo Gallery."
+    ],
+    "guilty": [
+      "My notebook? I lost it... well, it stayed at the printer's. Time stamps can always be disputed, can't they?",
+      "I was on the mezzanine photographing the ceiling. I can't prove anything, if you want my opinion."
+    ]
+  },
+  {
+    "code": "V06",
+    "name": "Raffles",
+    "innocent": [
+      "As an antiques dealer, I know what the pieces are worth. I came to appraise a painting; I left at 11:20 p.m., cloakroom ticket to prove it.",
+      "I'm only interested in old paintings. The crown jewels? Not my area."
+    ],
+    "guilty": [
+      "A burglar? I find that insulting. I merely... collect. Display case V12 is fragile; who knew that? Me. A coincidence.",
+      "I took the wrong door on my way out, that's all. The storeroom corridor is dark, it's easy to get lost there."
+    ]
+  },
+  {
+    "code": "V07",
+    "name": "Vautrin",
+    "innocent": [
+      "I was studying the archives in the Pavillon de l'Horloge; the curator saw me leave at a quarter to midnight.",
+      "At my age, you don't run around galleries at night. I was in the library, and that's that."
+    ],
+    "guilty": [
+      "I noticed that the patrol came by every 40 minutes. Interesting for a historian, isn't it? That's all I'm saying.",
+      "The dust? I never went into the gallery. If there are traces, they were made by someone who wanted to copy me."
+    ]
+  },
+  {
+    "code": "E01",
+    "name": "Indiana Jones",
+    "innocent": [
+      "I was coordinating security; the rounds are recorded in my hourly report. Everything is at your disposal.",
+      "If an intruder had come through, my screens would have shown it. At 11:52 p.m., the cameras failed — a coincidence, according to the technician."
+    ],
+    "guilty": [
+      "I had to cut the power for maintenance... at 11:52 p.m.? It's a troubling coincidence, I'll grant you that.",
+      "My key? Everyone asks me for a copy. Who knows who had it after me."
+    ]
+  },
+  {
+    "code": "E02",
+    "name": "Tintin",
+    "innocent": [
+      "I was doing my 11:00 p.m. round in the Denon wing, as recorded in the log. Every checkpoint is stamped.",
+      "Nothing unusual last night, except a service door that wasn't properly closed. I reported it by radio at 11:48 p.m."
+    ],
+    "guilty": [
+      "I heard an alarm, but my orders were to check first... yes, I waited. It was a mistake, I admit it, nothing more.",
+      "My badge? It was in my pocket. Well, I think so. Badges get lent so easily... I really don't know."
+    ]
+  },
+  {
+    "code": "E03",
+    "name": "Lara Croft",
+    "innocent": [
+      "I was preparing an exhibition on the crown jewels. I worked in my office until 11:40 p.m., then I went home.",
+      "I know the inventory by heart: the four pieces were there at 10:15 p.m., during my last check."
+    ],
+    "guilty": [
+      "I was filing the documents for display case V14... Yes, the Diadem's case. Nothing to do with the theft, I assure you.",
+      "The emergency opening systems? I'm the one who has the manual. Anyone could have read it in my office."
+    ]
+  },
+  {
+    "code": "E04",
+    "name": "Sherlock Holmes",
+    "innocent": [
+      "I record everything that goes in and out of the storerooms. Nothing left last night, it's mathematical.",
+      "A logical mind does not go astray: the dust on the floor in front of the storeroom was undisturbed. The masterpiece did not move."
+    ],
+    "guilty": [
+      "I had noticed that the V16 lock had shown micro-scratches for weeks. I didn't report it; that may have been a mistake.",
+      "My deductions? They led me near the display case, to check. Nothing more. I don't like people doubting my methods."
+    ]
+  },
+  {
+    "code": "E05",
+    "name": "Phileas Fogg",
+    "innocent": [
+      "I closed the galleries at 9:15 p.m. precisely, as I do every evening. My round log is meticulous.",
+      "I am punctual, Detective. If the theft happened at 11:52 p.m., I was on my break from 11:45 p.m. to midnight, in the staff canteen, with three witnesses."
+    ],
+    "guilty": [
+      "My break? I may have lingered a little in the corridors. The canteen clock was running slow, perhaps. You can't check everything.",
+      "Rounds sometimes stray from the log, you know. Routine is just for appearances."
+    ]
+  }
+]

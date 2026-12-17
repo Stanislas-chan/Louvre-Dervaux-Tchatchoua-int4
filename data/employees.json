@@ -1,0 +1,7 @@
+[
+  {"code": "E01", "name": "Indiana Jones", "role": "head of security"},
+  {"code": "E02", "name": "Tintin", "role": "night guard"},
+  {"code": "E03", "name": "Lara Croft", "role": "curator"},
+  {"code": "E04", "name": "Sherlock Holmes", "role": "storeroom manager"},
+  {"code": "E05", "name": "Phileas Fogg", "role": "gallery manager"}
+]

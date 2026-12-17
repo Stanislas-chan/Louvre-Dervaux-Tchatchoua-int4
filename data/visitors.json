@@ -1,0 +1,9 @@
+[
+  {"code": "V01", "name": "Arsène Lupin", "role": "museum guide"},
+  {"code": "V02", "name": "Fantômas", "role": "anonymous patron"},
+  {"code": "V03", "name": "Carmen Sandiego", "role": "art expert"},
+  {"code": "V04", "name": "Catwoman", "role": "collector"},
+  {"code": "V05", "name": "Rocambole", "role": "journalist"},
+  {"code": "V06", "name": "Raffles", "role": "antiques dealer"},
+  {"code": "V07", "name": "Vautrin", "role": "historian"}
+]

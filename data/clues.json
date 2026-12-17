@@ -1,0 +1,62 @@
+[
+  {
+    "id": "C01",
+    "title": "Bypassed alarm",
+    "text": "The alarm system of the Apollo Gallery was disabled from 11:52 p.m. to 12:01 a.m., then reset. Only someone who knew the maintenance code could have done it.",
+    "role": "alarm_bypass"
+  },
+  {
+    "id": "C02",
+    "title": "Glove prints",
+    "text": "Traces of thin gloves were found on display case V12. The laboratory links them to the artwork handling protocol.",
+    "role": "glove_prints"
+  },
+  {
+    "id": "C03",
+    "title": "Attendance log",
+    "text": "The time-stamped attendance log shows unusual comings and goings near the Apollo Gallery between 10:00 p.m. and midnight.",
+    "role": "attendance_log"
+  },
+  {
+    "id": "C04",
+    "title": "Log keyword",
+    "text": "The word that appears most often in the night log is “storage”: several trips towards the storage areas were recorded, far from the public galleries.",
+    "role": "log_keyword"
+  },
+  {
+    "id": "C05",
+    "title": "Contradictory testimony",
+    "text": "Two witnesses describe the same person in two opposite places at the same moment: one of them is lying, or a third person is moving around unnoticed.",
+    "role": "contradictory_testimony"
+  },
+  {
+    "id": "C06",
+    "title": "Camera footage",
+    "text": "The main recorder was cut off, but the gallery's backup camera shows a gloved figure near the display cases at 11:54 p.m. The face stays out of frame.",
+    "role": "camera_footage"
+  },
+  {
+    "id": "C07",
+    "title": "Gap in the timeline",
+    "text": "Between 11:52 p.m. and 11:58 p.m., no badge was used on the gallery doors: the person moved around while the alarm was disabled.",
+    "role": "timeline_gap"
+  },
+  {
+    "id": "C08",
+    "title": "Undisturbed dust",
+    "text": "The dust in front of the service door is undisturbed, yet the camera shows someone going through it: the video was edited.",
+    "role": "frame_up"
+  },
+  {
+    "id": "C09",
+    "title": "Solid alibi",
+    "text": "The visitors' testimonies and badges match up: nobody was in the gallery after 11:30 p.m.",
+    "role": "solid_alibi"
+  },
+  {
+    "id": "C10",
+    "title": "Storeroom inventory",
+    "text": "The four pieces are found in the galleries' storeroom, outside the inventory: they never left the museum.",
+    "role": "fake_theft"
+  }
+]

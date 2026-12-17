@@ -1,0 +1,99 @@
+[
+  {
+    "id": "P01",
+    "title": "Camera room code",
+    "question": "The technician left a note: “The access code is the number of letters in APOLLO GALLERY (without the space), followed by the number of stolen pieces.”",
+    "hint": "APOLLO GALLERY has 13 letters; four pieces were stolen.",
+    "answer": "134"
+  },
+  {
+    "id": "P02",
+    "title": "Night log keyword",
+    "text": "11:41 p.m. door B — passage to storage. 11:47 p.m. south corridor — heading for storage. 11:55 p.m. back from storage. 12:03 a.m. north storage — check. 12:12 a.m. storage: nothing to report.",
+    "hint": "The same word appears five times in the log.",
+    "answer": "storage"
+  },
+  {
+    "id": "P03",
+    "title": "Inconsistency detection",
+    "versions": [
+      {
+        "type": "single_thief",
+        "question": "Two witnesses place the same person in two different places at the same moment. What do you do?",
+        "choices": {
+          "A": "Dismiss both testimonies.",
+          "B": "Check the timeline and cross-check with the facts.",
+          "C": "Make an accusation immediately."
+        },
+        "correct_answer": "B"
+      },
+      {
+        "type": "thief_with_accomplice",
+        "question": "The attendance log shows a door opened twice within one minute, at the two opposite ends of the museum.",
+        "choices": {
+          "A": "Trust the log: someone runs very fast.",
+          "B": "Two people used the same badge: look for an accomplice.",
+          "C": "Ignore this detail, it leads nowhere."
+        },
+        "correct_answer": "B"
+      },
+      {
+        "type": "fake_theft",
+        "question": "The storeroom inventory, cross-checked with the loan registers, shows that no artwork left the museum.",
+        "choices": {
+          "A": "The jewels were moved during the night without being recorded.",
+          "B": "The theft is fictitious: nothing actually left the storerooms.",
+          "C": "The registers were falsified by an employee."
+        },
+        "correct_answer": "B"
+      },
+      {
+        "type": "frame_up",
+        "question": "The backup camera shows a person entering through the service door at 11:54 p.m., but the dust in front of that door is undisturbed.",
+        "choices": {
+          "A": "The video was doctored: the person filmed is innocent.",
+          "B": "The person came in without leaving any traces.",
+          "C": "The traces were cleaned up by an accomplice."
+        },
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "title": "Reconstruction of the night's timeline",
+    "events": [
+      {
+        "letter": "a",
+        "time": "11:50 p.m.",
+        "event": "The main video recorder is cut off: the gallery cameras stop recording."
+      },
+      {
+        "letter": "b",
+        "time": "11:52 p.m.",
+        "event": "The anti-theft alarm goes off and is immediately disabled with the maintenance code."
+      },
+      {
+        "letter": "c",
+        "time": "11:54 p.m.",
+        "event": "The gloved figure enters the Apollo Gallery through the service door."
+      },
+      {
+        "letter": "d",
+        "time": "11:56 p.m.",
+        "event": "Display cases V12, V14, V16 and V18 are opened with the maintenance key."
+      },
+      {
+        "letter": "e",
+        "time": "11:58 p.m.",
+        "event": "The figure leaves through the same corridor, a bag over the shoulder."
+      },
+      {
+        "letter": "f",
+        "time": "12:01 a.m.",
+        "event": "The alarm is reset and the recorder restarts: everything looks normal."
+      }
+    ],
+    "hint": "The cameras go off before the alarm is disabled; the figure enters before opening the display cases, and the alarm is reset last."
+  }
+]
