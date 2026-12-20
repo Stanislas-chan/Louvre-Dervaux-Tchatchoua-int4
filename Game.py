@@ -4,12 +4,106 @@ import investigation
 import mini_games
 import utils
 
+def press_enter():
+    input("Press Enter to continue...")
+
+import random
+from characters import VISITORS, EMPLOYEES, CODES
+from utils import load_file, write_json
+
+def _generate_game():
+    case_types = ["single_thief", "thief_with_accomplice",
+                  "frame_up", "fake_theft"]
+
+    case_type = random.choice(case_types)
+
+    main_culprit = None
+    accomplice = None
+    innocent = None
+
+    if case_type != "fake_theft":
+        main_culprit = random.choice(VISITORS)[0]
+
+    if case_type == "thief_with_accomplice":
+        accomplice = random.choice(EMPLOYEES)[0]
+
+    if case_type == "frame_up":
+        innocent = random.choice(VISITORS)[0]
+
+        while innocent == main_culprit:
+            innocent = random.choice(VISITORS)[0]
+
+    base_scores = {}
+
+    for code in CODES:
+        base_scores[code] = random.randint(5, 30)
+
+    items = load_file("stolen_items.json")
+    initial_theft_value = 0
+
+    for item in items:
+        initial_theft_value += item["estimated_value"]
+
+    truth = {
+        "main_culprit": main_culprit,
+        "accomplice": accomplice,
+        "case_type": case_type,
+        "innocent": innocent,
+        "initial_theft_value": initial_theft_value,
+        "base_scores": base_scores
+    }
+
+    write_json(truth, "game_truth.json")
+
+    return truth
+
+
+from characters import VISITORS, CODES
+from clues import choose_clues
+
+def _display_status(detective, truth):
+    suspects = detective["identified_suspects"]
+    clues = detective["found_clues"]
+    available_clues = choose_clues(truth["case_type"])
+
+    names = []
+
+    for code in suspects:
+        names.append(CODES[code])
+
+    print(f"--- Investigation status — Chapter {detective['chapter']} ---")
+    print(f"Detective's score: {detective['score']}")
+    print(f"Identified suspects ({len(suspects)}/{len(VISITORS)}):", ", ".join(names))
+    print(f"Clues found ({len(clues)}/{len(available_clues)}):", ", ".join(clues))
+
 
 def _collect_clue(detective, code, truth):
     available = clues.choose_clues(truth["case_type"])
     if code in available and code not in detective["found_clues"]:
         detective["found_clues"].append(code)
         print("[+ Clue", code, "added to your file]")
+
+
+from utils import load_file, add_to_log
+
+def _chapter1(detective, context, truth):
+    print("=" * 60)
+    print("CHAPTER 1 — DISCOVERY OF THE THEFT")
+    print("=" * 60)
+
+    print("Four jewels have disappeared from the Louvre.")
+    print(f"Detective {detective['name']}, your investigation begins.")
+
+    items = load_file("stolen_items.json")
+
+    print("\nList of missing pieces:")
+
+    for item in items:
+        print(item["id"], item["name"],
+              item["display_case"], item["location"],
+              item["estimated_value"], "€")
+
+    print("Total estimated value:", truth["initial_theft_value"], "€")
 
 
 def _chapter2(detective, context, truth):
@@ -71,3 +165,43 @@ def _chapter3(detective, context, truth):
     utils.add_to_log("Interrogations completed.")
     detective["chapter"] = 4
     press_enter()
+
+    import savegame
+
+    def start_investigation(detective):
+        resumed = False
+
+        if savegame.check():
+            answer = input("Resume saved game? (yes/no): ").strip().lower()
+
+            if answer == "yes":
+                detective, context, truth = savegame.load()
+                resumed = True
+                _display_status(detective, truth)
+
+        if not resumed:
+            truth = _generate_game()
+            context = {"interrogated": []}
+
+        while detective["chapter"] < 6:
+
+            if detective["chapter"] == 1:
+                _chapter1(detective, context, truth)
+
+            elif detective["chapter"] == 2:
+                _chapter2(detective, context, truth)
+
+            elif detective["chapter"] == 3:
+                _chapter3(detective, context, truth)
+
+            elif detective["chapter"] == 4:
+                _chapter4(detective, context, truth)
+
+            elif detective["chapter"] == 5:
+                _chapter5(detective, context, truth)
+
+            savegame.save(detective, context, truth)
+
+        _chapter6(detective, context, truth)
+
+        savegame.erase()
