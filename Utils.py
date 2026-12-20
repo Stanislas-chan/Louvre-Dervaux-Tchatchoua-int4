@@ -6,8 +6,8 @@ def path(name):
 
 def load_file(name):
     with open(name, 'r', encoding='utf-8') as f:
-        name = json.load(f)
-        return (name)
+        content = json.load(f)
+        return content
 
 def write_json(name, data):
     with open(name, 'w', encoding='utf-8') as f:
@@ -23,5 +23,15 @@ def replace_report(content):
         with open(path, 'w', encoding='utf-8') as f:
             f.write(content)
 def sort_scores(scores):
-    scores.sort(key=lambda x: x[1], reverse=True)
-    return scores
+    ranking=[]
+    for code in scores:
+        ranking.append(code,scores[code])
+    for i in range (len(ranking)):
+        for j in range(i+1,len(ranking)):
+            if ranking[j][1]>ranking[i][1]:
+                temp=ranking[i]
+                ranking[i]=ranking[j]
+                ranking[j]=temp
+    return ranking
+
+
